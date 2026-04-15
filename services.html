@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | Eagle Concrete Coatings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#6c391d",
+                    "on-primary-container": "#708ab5",
+                    "on-surface-variant": "#44474e",
+                    "on-tertiary-fixed": "#341100",
+                    "secondary-fixed": "#ffdad4",
+                    "surface-bright": "#f9f9f9",
+                    "primary": "#000a1e",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#2f3131",
+                    "background": "#f9f9f9",
+                    "primary-fixed": "#d6e3ff",
+                    "on-primary-fixed-variant": "#2d476f",
+                    "on-secondary-fixed": "#410000",
+                    "secondary-container": "#e41f13",
+                    "surface-variant": "#e2e2e2",
+                    "on-secondary-container": "#fffbff",
+                    "surface-container-highest": "#e2e2e2",
+                    "tertiary-fixed": "#ffdbcb",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#002147",
+                    "secondary": "#bc0000",
+                    "outline": "#74777f",
+                    "inverse-on-surface": "#f1f1f1",
+                    "tertiary": "#180500",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#dadada",
+                    "surface-container-low": "#f3f3f3",
+                    "on-surface": "#1a1c1c",
+                    "on-secondary-fixed-variant": "#930000",
+                    "on-tertiary-container": "#b97958",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#3d1500",
+                    "on-primary-fixed": "#001b3d",
+                    "secondary-fixed-dim": "#ffb4a8",
+                    "error": "#ba1a1a",
+                    "on-error-container": "#93000a",
+                    "surface": "#f9f9f9",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#aec7f6",
+                    "outline-variant": "#c4c6cf",
+                    "on-background": "#1a1c1c",
+                    "tertiary-fixed-dim": "#ffb691",
+                    "surface-container-high": "#e8e8e8",
+                    "surface-container": "#eeeeee",
+                    "inverse-primary": "#aec7f6",
+                    "surface-tint": "#465f88"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .grit-overlay {
+            position: relative;
+        }
+        .grit-overlay::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-blue-900 dark:text-white uppercase"><a href="index.html"><img alt="Eagle Concrete Coatings Logo" class="h-10 md:h-12 w-auto object-contain" src="Eagle Concrete Logo.jpg"/></a></div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-blue-900/60 dark:text-slate-400 pb-1 font-inter tracking-tight font-extrabold uppercase hover:text-red-600 hover:border-b-4 hover:border-red-700 transition-colors duration-300" href="index.html">Home</a>
+<a class="text-blue-900/60 dark:text-slate-400 pb-1 font-inter tracking-tight font-extrabold uppercase hover:text-red-600 hover:border-b-4 hover:border-red-700 transition-colors duration-300" href="about.html">About</a>
+<a class="text-blue-900/60 dark:text-slate-400 pb-1 font-inter tracking-tight font-extrabold uppercase hover:text-red-600 hover:border-b-4 hover:border-red-700 transition-colors duration-300" href="services.html">Services</a>
+<a class="text-blue-900/60 dark:text-slate-400 pb-1 font-inter tracking-tight font-extrabold uppercase hover:text-red-600 hover:border-b-4 hover:border-red-700 transition-colors duration-300" href="transformations.html">Transformations</a>
+<a class="text-blue-900/60 dark:text-slate-400 pb-1 font-inter tracking-tight font-extrabold uppercase hover:text-red-600 hover:border-b-4 hover:border-red-700 transition-colors duration-300" href="contact.html">Contact</a>
+</div>
+<a href="contact.html" class="hidden md:block"><button class="bg-secondary text-on-secondary px-6 py-2.5 rounded-lg font-bold hover:bg-red-700 transition-all scale-95 active:opacity-80 duration-200">
+                Get a Free Estimate
+            </button></a>
+<div class="md:hidden">
+<button id="mobile-menu-btn" class="material-symbols-outlined text-primary text-3xl focus:outline-none bg-transparent border-0 p-0 m-0 cursor-pointer">menu</button>
+</div>
+</div>
+<!-- Mobile Menu Display -->
+<div id="mobile-menu" class="hidden md:hidden bg-slate-50 dark:bg-slate-950 w-full px-8 py-4 flex flex-col gap-4 border-t border-slate-200 dark:border-slate-800 shadow-lg">
+<a class="text-blue-900 dark:text-white font-inter tracking-tight font-extrabold uppercase" href="index.html">Home</a>
+<a class="text-blue-900/60 dark:text-slate-400 font-inter tracking-tight font-extrabold uppercase hover:text-red-600 transition-colors duration-300" href="about.html">About</a>
+<a class="text-blue-900/60 dark:text-slate-400 font-inter tracking-tight font-extrabold uppercase hover:text-red-600 transition-colors duration-300" href="services.html">Services</a>
+<a class="text-blue-900/60 dark:text-slate-400 font-inter tracking-tight font-extrabold uppercase hover:text-red-600 transition-colors duration-300" href="transformations.html">Transformations</a>
+<a class="text-blue-900/60 dark:text-slate-400 font-inter tracking-tight font-extrabold uppercase hover:text-red-600 transition-colors duration-300" href="contact.html">Contact</a>
+<a href="contact.html"><button class="bg-secondary text-on-secondary w-full py-2.5 rounded-lg font-bold hover:bg-red-700 transition-all duration-200 mt-2">
+                Get a Free Estimate
+            </button></a>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative h-[614px] flex items-center grit-overlay bg-primary overflow-hidden">
+<div class="absolute inset-0 opacity-40">
+<img alt="Concrete finishing" class="w-full h-full object-cover" data-alt="industrial concrete floor with high gloss finish reflecting overhead lighting in a modern architectural space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0JlqctPtBf8JK1CEu7CWmcQv83T70EnnPtX07FIOZknUphESRPVcMFNfWhRS-lfDxlpQ_WKUK7R29TXarnh7Vk8OSdJ10PoMKUC3497O49yQsV3CSh2IydbV6a2renij78HA99IITtdM5HPmaaDER_QWVIUKu1GhowUSPr1ANZVsVXPhkq-qyBvpHeW15WClVUa3waraOfoZ_RbZncpyie6rPiWOLdRg1budwU4Wo-HXeR7MisRfBe7WEJ6t_wPHQLyarf1XU0w"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-transparent"></div>
+<div class="relative w-full px-8 max-w-screen-2xl mx-auto flex flex-col items-start">
+<span class="text-secondary font-bold tracking-widest uppercase text-sm mb-4">Unshakeable Quality</span>
+<h1 class="text-white text-6xl md:text-8xl font-black tracking-tighter leading-none max-w-4xl">
+                    SERVICES WE OFFER.
+                </h1>
+<p class="text-on-primary-container text-xl mt-6 max-w-xl font-medium">
+                    Architectural-grade concrete coatings engineered for extreme durability and aesthetic precision.
+                </p>
+</div>
+</section>
+<!-- Service Section 1: Garage -->
+<section class="bg-surface py-24 px-8">
+<div class="max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<div class="lg:col-span-5 space-y-8">
+<div class="inline-block px-4 py-1 bg-surface-container-high text-primary font-black text-xs tracking-[0.2em] uppercase">01 / Residential</div>
+<h2 class="text-5xl font-black tracking-tighter text-primary leading-tight">Garage Floor <br/>Coatings</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                        Transform your garage into a showroom-quality space. Our polyaspartic systems resist hot-tire pickup, chemical spills, and heavy impact while maintaining a flawless aesthetic.
+                    </p>
+<div class="space-y-4">
+<div class="flex items-center gap-4 group">
+<span class="material-symbols-outlined text-secondary" data-icon="verified">verified</span>
+<span class="font-bold tracking-tight text-primary">Expected Lifespan: 20+ Years</span>
+</div>
+<div class="flex items-center gap-4 group">
+<span class="material-symbols-outlined text-secondary" data-icon="shield">shield</span>
+<span class="font-bold tracking-tight text-primary">Chemical &amp; UV Resistant</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="aspect-square bg-surface-container-low rounded-lg overflow-hidden">
+<img alt="Garage floor" class="w-full h-full object-cover" data-alt="close up of grey flake epoxy garage floor coating with seamless finish and slight texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYks6VdpLmK8RKyDE_1TwYPzbFzysTfJ3foraeHf66EMUa0o-XsRXWCfNDhw8QLEqr_1wYh-tiYkeu-3w6zYlHi5Lb9Hmg6BidbNff8YeSCZgJVnsZCQFEUdEGIDX7NALI-30wnmpjQxffleJ9K-HQe2l081CM2fvgKpjmLP_BQOiWfp43WySZy1L6wvnx6y34nHvc76Oz2k7R4lRWHxSkOSUB_2elbCuO8bps-_jLbIStN16U6SjMORD45rooji-DO-mKZqCdlA"/>
+</div>
+<!-- Benefits List -->
+<div class="bg-primary-container p-8 rounded-lg flex flex-col justify-between text-white">
+<h3 class="text-xl font-black tracking-tight mb-6">KEY BENEFITS</h3>
+<ul class="space-y-4">
+<li class="flex justify-between border-b border-white/10 pb-2">
+<span class="text-on-primary-container text-xs uppercase tracking-widest font-bold">Durability</span>
+<span class="font-bold">Extreme</span>
+</li>
+<li class="flex justify-between border-b border-white/10 pb-2">
+<span class="text-on-primary-container text-xs uppercase tracking-widest font-bold">Slip-Resistance</span>
+<span class="font-bold">Industrial Grade</span>
+</li>
+<li class="flex justify-between border-b border-white/10 pb-2">
+<span class="text-on-primary-container text-xs uppercase tracking-widest font-bold">Maintenance</span>
+<span class="font-bold">Minimal</span>
+</li>
+</ul>
+<button class="mt-8 bg-secondary text-white px-6 py-3 rounded font-bold uppercase text-sm tracking-widest hover:opacity-90">View Project Gallery</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Meter (Signature Component) -->
+<section class="bg-surface-container-low py-12 px-8">
+<div class="max-w-screen-2xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+<div class="relative p-6 bg-surface-container-lowest border-l-4 border-primary">
+<span class="text-xs font-black text-secondary tracking-widest uppercase">Phase 01</span>
+<h4 class="text-lg font-bold text-primary mt-1">Diamond Grind</h4>
+<div class="h-1 bg-primary mt-4 w-full"></div>
+</div>
+<div class="relative p-6 bg-surface-container-lowest border-l-4 border-primary">
+<span class="text-xs font-black text-secondary tracking-widest uppercase">Phase 02</span>
+<h4 class="text-lg font-bold text-primary mt-1">Prep &amp; Repair</h4>
+<div class="h-1 bg-primary mt-4 w-full"></div>
+</div>
+<div class="relative p-6 bg-surface-container-lowest border-l-4 border-primary">
+<span class="text-xs font-black text-secondary tracking-widest uppercase">Phase 03</span>
+<h4 class="text-lg font-bold text-primary mt-1">Base Application</h4>
+<div class="h-1 bg-primary mt-4 w-full"></div>
+</div>
+<div class="relative p-6 bg-surface-container-lowest border-l-4 border-secondary">
+<span class="text-xs font-black text-secondary tracking-widest uppercase">Phase 04</span>
+<h4 class="text-lg font-bold text-primary mt-1">Top Coat Seal</h4>
+<div class="h-1 bg-secondary mt-4 w-full"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Service Section 2: Basement -->
+<section class="bg-surface py-24 px-8">
+<div class="max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-7 order-2 lg:order-1">
+<div class="grid grid-cols-2 gap-4">
+<div class="h-80 bg-surface-container-high rounded overflow-hidden">
+<img alt="Basement floor" class="w-full h-full object-cover" data-alt="luxury basement interior with metallic epoxy floor coating reflecting soft warm residential lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-atAZUjW_eVRW5o4tgvSVKJkBqskZmwCDH27NRM9AKRVO-YGgvhQiVOPrWCEyYCYw__XhVDwpV488RcbcboendXSDCoH_KGvHnUkhuKjuSkEAqzIivo1G61VyyjYwupjV0LmjGlpDzJyx9bOWv5opdn8stg0jI4H0qDeoQk20jJMYnknvgmtUemySKByBfCqZyPyZ_MbinlwWSCuk9Fed42Dv1VVS2WycQJCKtoHoZ_I2ERUrroTcSHyXyZXQMotKpCqk6uc45w"/>
+</div>
+<div class="h-80 mt-12 bg-surface-container-high rounded overflow-hidden">
+<img alt="Modern living space" class="w-full h-full object-cover" data-alt="seamless grey concrete floor in a modern minimalist basement living area" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcTPI785VgWU2How5TTq2kuRXt-PRsR4wzyrik9bVdUbp4jCkwk1DPDSAQOBMOAHuiCPATfUGvhBdSaZCpnTfP-9LQHqTn1OYdmeg-R1fi6peiqHjvxcavbeCzKHiJUoz0DmATyPCH9RiRAmLTtCajkecc_pw54_iPdB_LDEOUmVVAJQSW0vMhYPPZ71qyI3TbZP2cm-HHsF3JcTs5UuQxmb7GSNzJTJBaMorCI6LQUIfjHY3fzhumn04sECMucigLWTjYeZ_I7g"/>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 order-1 lg:order-2 space-y-8 text-right lg:text-left">
+<div class="inline-block px-4 py-1 bg-surface-container-high text-primary font-black text-xs tracking-[0.2em] uppercase">02 / Residential</div>
+<h2 class="text-5xl font-black tracking-tighter text-primary leading-tight">Basement <br/>Floors</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                        Say goodbye to damp, dusty concrete. Our moisture-mitigating coatings seal out vapor and create a warm, livable space thatâ€™s easy to clean and allergy-friendly.
+                    </p>
+<div class="flex flex-col lg:items-start items-end gap-4">
+<div class="flex items-center gap-4">
+<span class="font-bold tracking-tight text-primary">Waterproof Barrier</span>
+<span class="material-symbols-outlined text-secondary" data-icon="water_drop">water_drop</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-bold tracking-tight text-primary">Expected Lifespan: 20+ Years</span>
+<span class="material-symbols-outlined text-secondary" data-icon="schedule">schedule</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Service Section 3: Patio (Asymmetric Bento) -->
+<section class="bg-primary py-24 px-8 grit-overlay overflow-hidden">
+<div class="max-w-screen-2xl mx-auto">
+<div class="mb-16">
+<span class="text-secondary font-black text-xs tracking-[0.2em] uppercase">03 / Outdoor</span>
+<h2 class="text-white text-5xl font-black tracking-tighter mt-4 leading-tight">Patio &amp; Outdoor <br/>Surfaces</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2 relative group overflow-hidden rounded-lg aspect-[16/9]">
+<img alt="Patio coating" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="sunlit outdoor patio with non-slip decorative concrete coating surrounding a swimming pool" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvHsChTig26UynCXKoaXeZvSklhRTtxZTU-IIlkqMQepTOdOKffvvn9XiAYVh3ohm9HYsv3--hV6Rj8n6tPUp2niK9L6RqkapOxUd7mEuQSrJMxGOw3F8CTDCfsevn5KIpmx2IkZKruAAEBLj043Hel4NU9bUFLYpAy1NypkxbMo0Ywzrkazdzwsfnbtt_zDmOD0QPDSmoS7SAHNsolf6aLgnFNacrU7V37QMRosMvCwbGkuUYqFs_aOi7oRGWywEKo3Z0z6p5lQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary to-transparent opacity-60"></div>
+<div class="absolute bottom-8 left-8">
+<h4 class="text-white text-2xl font-bold tracking-tight">Weather-Proof Performance</h4>
+<p class="text-on-primary-container mt-2">UV-stable formulas that won't yellow or crack.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-lg flex flex-col justify-between">
+<div>
+<h3 class="text-primary text-2xl font-black tracking-tight mb-4 uppercase">Outdoor Spec</h3>
+<p class="text-on-surface-variant font-medium">Specially formulated polyaspartic that breathes, preventing moisture trapping while remaining 100% UV resistant.</p>
+</div>
+<div class="mt-8 space-y-4">
+<div class="flex justify-between items-center py-2 border-b border-surface-variant">
+<span class="text-xs font-bold uppercase tracking-wider text-outline">Slip Rating</span>
+<span class="font-bold text-secondary">R12 Certified</span>
+</div>
+<div class="flex justify-between items-center py-2">
+<span class="text-xs font-bold uppercase tracking-wider text-outline">Lifespan</span>
+<span class="font-bold text-primary">20+ Years</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Service Section 4: Commercial (Industrial Precision) -->
+<section class="bg-surface py-24 px-8">
+<div class="max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8 mb-16">
+<div class="max-w-2xl">
+<span class="inline-block px-4 py-1 bg-primary text-white font-black text-xs tracking-[0.2em] uppercase mb-4">04 / Heavy Duty</span>
+<h2 class="text-6xl font-black tracking-tighter text-primary leading-none">Commercial &amp; Industrial Coatings</h2>
+</div>
+<div class="text-right">
+<p class="text-on-surface-variant text-lg max-w-sm ml-auto">Engineering solutions for facilities requiring chemical resistance and high-traffic endurance.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+<div class="md:col-span-2 h-[500px] bg-slate-200 rounded overflow-hidden">
+<img alt="Industrial warehouse" class="w-full h-full object-cover" data-alt="massive industrial warehouse with high-visibility safety yellow markings on polished concrete floor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEtCfLTlceXnHwOVLuxdvKdI_MrYPxwfqEQC9_KTHErZvWTm_WZF3-w4dmx-jlHXcFSWKLXZSXW5IsYWgw4eNuNGeoJ474GzPa4W5jBZd14_GZpe9lCaYFEHNzLL4TTJhkxyYq_Wd_jc4tLiSQmX4Z7G75wY2Dw2LXZWnPo3FFz1rcZIuNZRy4YbHk6Qx58urleAQYVm-G-OZiUkizXUpAvsfOvPGDLEoQ80_OTNGuuWR3Si92huj61wE5FezCwf9pidNFxnpaCg"/>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-high h-[242px] p-8 flex flex-col justify-end">
+<h4 class="text-xl font-bold text-primary">Manufacturing</h4>
+<p class="text-sm text-on-surface-variant mt-2">Impact resistant floor systems.</p>
+</div>
+<div class="bg-secondary h-[242px] p-8 flex flex-col justify-end text-white">
+<h4 class="text-xl font-bold">Showrooms</h4>
+<p class="text-sm opacity-90 mt-2">High-gloss, aesthetic precision.</p>
+</div>
+</div>
+<div class="bg-primary-container p-8 text-white flex flex-col h-full">
+<span class="material-symbols-outlined text-4xl mb-6" data-icon="factory">factory</span>
+<h3 class="text-2xl font-black tracking-tight mb-4">SYSTEM SPECS</h3>
+<div class="space-y-6 flex-grow">
+<div>
+<span class="text-xs uppercase tracking-widest text-on-primary-container font-bold">Tensile Strength</span>
+<div class="text-lg font-bold">Extreme Duty</div>
+</div>
+<div>
+<span class="text-xs uppercase tracking-widest text-on-primary-container font-bold">Cure Time</span>
+<div class="text-lg font-bold">24 Hours (Walk-on)</div>
+</div>
+<div>
+<span class="text-xs uppercase tracking-widest text-on-primary-container font-bold">Warranty</span>
+<div class="text-lg font-bold">Commercial Grade</div>
+</div>
+</div>
+<button class="mt-8 border-2 border-white/20 hover:border-secondary py-3 font-bold uppercase text-xs tracking-widest transition-colors">Request Spec Sheet</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="bg-primary-container py-32 px-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/2 h-full bg-secondary/10 skew-x-12 translate-x-32"></div>
+<div class="max-w-screen-2xl mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-white text-5xl md:text-7xl font-black tracking-tighter leading-none">READY FOR A <br/>FOUNDATION SHIFT?</h2>
+<p class="text-on-primary-container text-xl mt-8 max-w-lg font-medium">Schedule your site assessment today. We provide detailed estimates with technical specifications for every project.</p>
+</div>
+<div class="bg-white p-10 rounded-lg shadow-2xl">
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-[10px] uppercase tracking-[0.2em] font-black text-primary">Full Name</label>
+<input class="bg-surface-container-highest border-none focus:ring-2 focus:ring-primary p-3 rounded" placeholder="John Doe" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-[10px] uppercase tracking-[0.2em] font-black text-primary">Phone Number</label>
+<input class="bg-surface-container-highest border-none focus:ring-2 focus:ring-primary p-3 rounded" placeholder="(952) 769-7905" type="tel"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-[10px] uppercase tracking-[0.2em] font-black text-primary">Service Interest</label>
+<select class="bg-surface-container-highest border-none focus:ring-2 focus:ring-primary p-3 rounded">
+<option>Garage Floor Coating</option>
+<option>Basement Floor</option>
+<option>Patio &amp; Outdoor</option>
+<option>Commercial/Industrial</option>
+</select>
+</div>
+<button class="w-full bg-secondary text-white font-black py-4 uppercase tracking-[0.3em] hover:bg-red-700 transition-colors shadow-lg shadow-secondary/20" type="submit">
+                            Get Free Estimate
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-blue-900 dark:bg-slate-950">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-8 py-12 max-w-screen-2xl mx-auto">
+<div class="mb-8 md:mb-0"><img alt="Eagle Concrete Coatings Logo" class="h-10 w-auto object-contain brightness-0 invert" src="Eagle Concrete Logo.jpg"/></div>
+<div class="flex flex-col md:flex-row gap-8 items-center">
+<div class="flex gap-8">
+<a class="font-inter text-sm tracking-widest uppercase text-slate-300 hover:text-red-500 transition-colors" href="#">Privacy Policy</a>
+<a class="font-inter text-sm tracking-widest uppercase text-slate-300 hover:text-red-500 transition-colors" href="#">Terms of Service</a>
+<a class="font-inter text-sm tracking-widest uppercase text-slate-300 hover:text-red-500 transition-colors" href="#">Safety Standards</a>
+</div>
+<div class="text-white font-inter text-sm tracking-widest uppercase opacity-60">
+                    Â© 2024 EAGLE CONCRETE COATINGS. ALL RIGHTS RESERVED.
+                </div>
+</div>
+</div>
+</footer>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        if(btn && menu) {
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+                menu.classList.toggle('flex');
+            });
+        }
+    });
+</script>
+</body></html>
